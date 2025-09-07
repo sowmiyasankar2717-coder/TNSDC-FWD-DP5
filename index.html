@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>My Portfolio</h1>
+    <nav>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>Hello! I'm sowmiya, an aspiring web developer passionate about building beautiful and functional websites. I love learning new technologies and creating projects that solve real-world problems.</p>
+  </section>
+
+  <section id="projects">
+    <h2>My Projects</h2>
+    <div class="projects">
+      <div class="project-card">
+        <h3>Project One</h3>
+        <p>Description of project one goes here.</p>
+        <button onclick="showDetails('Project One')">View More</button>
+      </div>
+      <div class="project-card">
+        <h3>Project Two</h3>
+        <p>Description of project two goes here.</p>
+        <button onclick="showDetails('Project Two')">View More</button>
+      </div>
+      <div class="project-card">
+        <h3>Project Three</h3>
+        <p>Description of project three goes here.</p>
+        <button onclick="showDetails('Project Three')">View More</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <p>If you'd like to work together, feel free to reach out!</p>
+    <form onsubmit="submitForm(event)">
+      <input type="text" id="name" placeholder="Your Name" required /> <br><br>
+      <input type="email" id="email" placeholder="Your Email" required /> <br><br>
+      <textarea id="message" placeholder="Your Message" required></textarea> <br><br>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 My Portfolio | Built with ❤️ by Me</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
